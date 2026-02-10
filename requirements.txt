@@ -1,0 +1,31 @@
+# Core Framework
+Flask==3.1.2
+Flask-SQLAlchemy==3.1.1
+Flask-Login==0.6.3
+Flask-Bcrypt==1.0.1
+Flask-Migrate==4.0.4
+Flask-WTF==1.2.1
+Flask-APScheduler==1.12.5
+
+# Database
+SQLAlchemy==2.0.45
+psycopg2-binary
+alembic==1.11.1
+
+# Utilities
+python-dotenv==1.2.1
+python-docx
+requests==2.32.5
+ummalqura
+
+# AI/ML
+groq
+
+# Production Server
+gunicorn==21.2.0
+
+# Development
+pytest
+pytest-cov
+black
+flake8
